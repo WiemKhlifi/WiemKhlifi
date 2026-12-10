@@ -18,4 +18,4 @@
 
 ## 📫 Find me
 
-[LinkedIn](https://linkedin.com/in/wiem-khlifi) · [Google Scholar](https://scholar.google.com/citations?user=FD4IWoIAAAAJ&hl=en)
+✉️ [wiiem.khlifi@gmail.com](mailto:wiiem.khlifi@gmail.com) · [LinkedIn](https://linkedin.com/in/wiem-khlifi) · [Google Scholar](https://scholar.google.com/citations?user=FD4IWoIAAAAJ&hl=en)
